@@ -1,0 +1,8 @@
+# Where ai-pipeline-demo's secrets live in Survos's OpenBao (kv/ mount). Names and paths only.
+# Without OpenBao, put your own values in .env.local as usual.
+# With `bao login` done: ~/sites/docker/bin/secrets-pull writes the local set into .env.local.
+local:
+  ASSEMBLYAI_API_KEY: shared/assemblyai#api_key
+  MISTRAL_API_KEY: shared/mistral#api_key
+  OPENAI_API_KEY: shared/openai#api_key
+  TYPESAFE_API_KEY: shared/typesafe#api_key
